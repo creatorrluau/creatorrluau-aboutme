@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>about me</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Inter:wght@400;500&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scan" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <header class="top">
+      <a href="#about" class="brand" id="brand"></a>
+      <nav>
+        <a href="#about">about</a>
+        <a href="#projects">projects</a>
+        <a href="#interests">interests</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="hero panel reveal">
+        <div class="hero-text">
+          <h1><span id="greeting"></span><span class="caret" aria-hidden="true"></span></h1>
+          <div id="bio"></div>
+          <p class="aside" id="aside"></p>
+          <ul class="tags" id="tags"></ul>
+          <p class="status" id="status"><span class="dot"></span><span id="status-text"></span></p>
+        </div>
+        <div class="hero-side">
+          <div class="avatar-stage" id="avatar-stage">
+            <div class="avatar-glow" aria-hidden="true"></div>
+            <img id="avatar-img" alt="my avatar" hidden>
+            <canvas id="avatar-freeze" hidden></canvas>
+            <div class="avatar-fallback" id="avatar-fallback" hidden>
+              <span>( •‿• )</span>
+            </div>
+          </div>
+          <div class="hero-bar">
+            <button class="btn" id="pause-btn" type="button">pause dance</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="block">
+        <h2 class="reveal">projects</h2>
+        <div class="projects" id="project-list"></div>
+      </section>
+
+      <section id="interests" class="block">
+        <h2 class="reveal">stuff i like</h2>
+        <div class="shelf" id="shelf"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span id="foot-text"></span>
+      <span class="hint">↑↑↓↓←→←→ b a</span>
+    </footer>
+  </div>
+
+  <div class="corner" id="corner" hidden>
+    <div class="zzz" aria-hidden="true"><span>z</span><span>z</span><span>z</span></div>
+    <img id="corner-img" alt="">
+    <button class="corner-btn" id="corner-btn" type="button" title="next" hidden>↻</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
