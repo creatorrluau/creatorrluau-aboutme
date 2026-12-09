@@ -42,7 +42,7 @@ window.SITE = {
   // images are optional (0–2 look best). link is optional too.
   projects: [
     {
-      title: "PROJECT ONE",
+      title: "casualty sph",
       desc: "created by me.",
       link: "",
       images: []
@@ -61,11 +61,11 @@ window.SITE = {
   //      leave it "" and a generated poster is shown instead.
   // size: "tall" (600x900 grids, the default) or "square" (icons/logos)
   likes: [
-    { title: "Hotline Miami",  img: "", link: "" },
-    { title: "Garry's Mod",    img: "", link: "" },
-    { title: "ULTRAKILL",      img: "", link: "" },
-    { title: "Celeste",        img: "", link: "" },
-    { title: "Roblox",         img: "", link: "", size: "square" }
+    { title: "Roblox",  img: "https://cdn2.steamgriddb.com/thumb/6eee3a4c7b5992cbe5f4ca7d6d2dc7e6.jpg", link: "" },
+    { title: "Garry's Mod",    img: "https://cdn2.steamgriddb.com/thumb/826e2126ca226db4aa4ffe75f22f5c88.jpg", link: "" },
+    { title: "Ready Or Not",      img: "https://cdn2.steamgriddb.com/thumb/c985efc7c9151cc67cce10a8a204f498.jpg", link: "" },
+    { title: "Team Fortress 2",        img: "https://cdn2.steamgriddb.com/thumb/f64230dace882ba8b2d14ebfd24dc0a3.jpg", link: "" },
+    { title: "Grand Theft Auto II",         img: "https://cdn2.steamgriddb.com/thumb/5f48d31f3102704d1c2d1fef0a403639.jpg", link: "", size: "square" }
   ],
 
   // tiny text in the footer
